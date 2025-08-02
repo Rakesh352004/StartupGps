@@ -3,7 +3,7 @@ import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Features from "@/components/Features";
 import AIDemo from "@/components/AIDemo";
-import CTA from "@/components/CTA";
+import Newsletter from "@/components/Newsletter";
 import Footer from "@/components/Footer";
 import TechBackground from "@/components/TechBackground";
 
@@ -18,7 +18,7 @@ export default function Home() {
           <Hero />
           <Features />
           <AIDemo />
-          <CTA />
+          <Newsletter />
           <Footer />
         </div>
       </div>
