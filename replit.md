@@ -7,6 +7,7 @@ Startup GPS is a full-stack web application designed to help entrepreneurs navig
 ## User Preferences
 
 Preferred communication style: Simple, everyday language.
+UI preferences: Modern sidebar navigation with comprehensive menu options including Idea Validation, Research Advisor, Team Finder, Roadmap, Dashboard, Help, and Contact.
 
 ## System Architecture
 

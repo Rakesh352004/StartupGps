@@ -1,3 +1,4 @@
+import Sidebar from "@/components/Sidebar";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Features from "@/components/Features";
@@ -8,12 +9,15 @@ import Footer from "@/components/Footer";
 export default function Home() {
   return (
     <div className="tech-background min-h-screen">
-      <Header />
-      <Hero />
-      <Features />
-      <AIDemo />
-      <Newsletter />
-      <Footer />
+      <Sidebar />
+      <div className="lg:ml-64">
+        <Header />
+        <Hero />
+        <Features />
+        <AIDemo />
+        <Newsletter />
+        <Footer />
+      </div>
     </div>
   );
 }
