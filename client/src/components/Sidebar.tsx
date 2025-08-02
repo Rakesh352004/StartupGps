@@ -92,13 +92,9 @@ export default function Sidebar() {
 
           {/* User Section */}
           <div className="p-4 border-t border-gray-800">
-            <div className="flex items-center space-x-4">
-              <button className="flex-1 bg-gradient-to-r from-purple-600 to-purple-500 hover:from-purple-700 hover:to-purple-600 px-4 py-2 rounded-lg font-medium transition-all duration-200 text-sm">
-                Sign In
-              </button>
-              <button className="px-4 py-2 border border-gray-700 rounded-lg text-gray-300 hover:bg-gray-800 transition-colors text-sm">
-                Register
-              </button>
+            <div className="text-center text-gray-400 text-sm">
+              <p>Welcome to Startup GPS</p>
+              <p className="text-xs mt-1">Build your startup with AI</p>
             </div>
           </div>
         </div>
